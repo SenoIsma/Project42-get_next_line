@@ -6,7 +6,7 @@
 /*   By: ibouhlel <ibouhlel@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/27 13:38:20 by ibouhlel          #+#    #+#             */
-/*   Updated: 2024/05/28 18:44:59 by ibouhlel         ###   ########.fr       */
+/*   Updated: 2024/06/02 16:14:19 by ibouhlel         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,19 @@
 
 # include <unistd.h>
 # include <stdlib.h>
+# ifndef BUFFER_SIZE
+#  define BUFFER_SIZE 10
+# endif
 
-size_t	ft_strlen(const char *s);
+char	*get_next_line(int fd);
+char 	*ft_read(int fd, char *buffer, char *str);
+char	*ft_line(char *str);
+char	*ft_strjoin(char const *s1, char const *s2);
+char	*ft_strdup(const char *s);
+void	*ft_calloc(size_t count, size_t size);
 char	*ft_strchr(const char *s, int c);
-char	*ft_strjoin(char *sstr, char *buffer);
-char    *ft_get_line(char *sstr);
-char    *new_sstr(char *sstr);
-char	*read_sstr(int fd, char *sstr);
-char    *get_next_line(int fd);
+size_t	ft_strlen(const char *s);
+size_t	ft_strlen_c(char *str, char c);
 
 
 #endif
