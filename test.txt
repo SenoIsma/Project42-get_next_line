@@ -1,5 +1,0 @@
-Ceci est un test
-Ceci n'est pas un test
-Ceci est un texte
-Ceci n'est pas un texte
-Ceci est juste des lettres.
