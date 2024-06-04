@@ -6,7 +6,7 @@
 /*   By: ibouhlel <ibouhlel@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/29 14:10:46 by ibouhlel          #+#    #+#             */
-/*   Updated: 2024/06/04 10:34:22 by ibouhlel         ###   ########.fr       */
+/*   Updated: 2024/06/04 14:12:23 by ibouhlel         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,7 +74,10 @@ char	*ft_read(int fd, char *buffer, char *str)
 	{
 		ret = read(fd, buffer, BUFFER_SIZE);
 		if (ret == -1)
+		{
+			buffer[0] = '\0';
 			return (free(str), NULL);
+		}
 		if (ret == 0 && str[0] == '\0')
 			return (free(str), NULL);
 		buffer[ret] = 0;
